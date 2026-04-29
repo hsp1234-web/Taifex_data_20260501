@@ -1,0 +1,4 @@
+# === TAIFEX 年度資料設定 ===
+# 請直接修改下方年份（格式：YYYY）
+start_year=2020
+end_year=2024
